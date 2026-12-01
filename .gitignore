@@ -62,3 +62,6 @@ scratch/
 
 # IPython Notebook templates
 template.ipynb
+# Course site build output
+dist/
+.vercel/

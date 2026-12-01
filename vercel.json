@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "python3 course/fetch_sources.py open && python3 course/build.py --dist dist",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/repo/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }]
+    }
+  ]
+}
